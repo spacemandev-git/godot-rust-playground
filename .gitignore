@@ -1,0 +1,43 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+.import/
+*.translation
+
+# Rust / Cargo
+playground-crate/target/
+playground-crate/Cargo.lock
+*.rs.bk
+
+# Compiled libraries
+*.dylib
+*.so
+*.dll
+*.pdb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-workspace
+*.sublime-project
+
+# macOS
+.DS_Store
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# Logs
+*.log
+
+# Build artifacts
+export/
+*.import

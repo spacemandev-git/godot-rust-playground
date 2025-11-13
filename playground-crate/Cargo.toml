@@ -1,0 +1,10 @@
+[package]
+name = "playground-crate"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+godot = { git = "https://github.com/godot-rust/gdext", branch = "master" }
+
+[lib]
+crate-type = ["cdylib"]

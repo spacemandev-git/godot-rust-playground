@@ -1,0 +1,14 @@
+[configuration]
+entry_symbol = "gdext_rust_init"
+compatibility_minimum = 4.1
+reloadable = true
+
+[libraries]
+macos.debug = "res://playground-crate/target/debug/libplayground_crate.dylib"
+macos.release = "res://playground-crate/target/release/libplayground_crate.dylib"
+
+windows.debug.x86_64 = "res://playground-crate/target/debug/playground_crate.dll"
+windows.release.x86_64 = "res://playground-crate/target/release/playground_crate.dll"
+
+linux.debug.x86_64 = "res://playground-crate/target/debug/libplayground_crate.so"
+linux.release.x86_64 = "res://playground-crate/target/release/libplayground_crate.so"
